@@ -2,19 +2,21 @@
 
 import { motion } from 'framer-motion';
 import { CountUp } from '@/app/components/animations/CountUp';
-import { Users, ThumbsUp, Clock, Award } from 'lucide-react';
+import { Star, Clock, Award, Sparkles } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
+// Solo cifras con respaldo: años de práctica, calificación del perfil de Google
+// (la misma que muestra la sección de reseñas) y datos del tratamiento.
 const stats = [
-  { icon: Users, value: 500, suffix: '' },
-  { icon: ThumbsUp, value: 98, suffix: '%' },
-  { icon: Clock, value: 45, suffix: 'min' },
   { icon: Award, value: 6, suffix: '+' },
+  { icon: Star, value: 5, suffix: '.0' },
+  { icon: Clock, value: 45, suffix: 'min' },
+  { icon: Sparkles, value: 1, suffix: '' },
 ];
 
 export function ServiceStats() {
   const t = useTranslations('whitening.stats');
-  const labels = [t('smiles'), t('satisfaction'), t('duration'), t('experience')];
+  const labels = [t('experience'), t('rating'), t('duration'), t('sessions')];
 
   return (
     <section className="bg-[#E8D5F2]/30 py-12 md:py-16">

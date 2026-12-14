@@ -18,7 +18,10 @@ export function CountUp({
   suffix = '',
   className,
 }: CountUpProps) {
-  const [count, setCount] = useState(0);
+  // Empieza en el valor final para que el HTML del servidor (lo que lee Google
+  // y lo que se ve antes de que cargue el JS) no muestre "0". La animación
+  // reinicia en 0 justo cuando el número entra en pantalla.
+  const [count, setCount] = useState(end);
   const ref = useRef<HTMLSpanElement>(null);
   const isInView = useInView(ref, { once: true, margin: '-50px' });
   const hasAnimated = useRef(false);
@@ -26,6 +29,7 @@ export function CountUp({
   useEffect(() => {
     if (isInView && !hasAnimated.current) {
       hasAnimated.current = true;
+      setCount(0);
       let startTime: number;
       const startValue = 0;
 

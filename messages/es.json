@@ -130,7 +130,7 @@
   },
   "whitening": {
     "metadata": {
-      "title": "Blanqueamiento dental en Guadalajara | Dra. Alondra Robles",
+      "title": "Blanqueamiento dental en Guadalajara",
       "description": "Blanqueamiento dental profesional en Guadalajara con la dentista Dra. Alondra Robles. Hasta 4 tonos más blanco en una sesión de 45 min. $2,200 MXN con limpieza dental incluida."
     },
     "hero": {
@@ -147,10 +147,10 @@
       "stat2": "por sesión"
     },
     "stats": {
-      "smiles": "Sonrisas transformadas",
-      "satisfaction": "Pacientes satisfechos",
+      "experience": "Años de experiencia",
+      "rating": "Calificación en Google",
       "duration": "Por sesión",
-      "experience": "Años de experiencia"
+      "sessions": "Sesión, con limpieza incluida"
     },
     "benefits": {
       "label": "Beneficios",

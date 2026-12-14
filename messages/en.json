@@ -130,7 +130,7 @@
   },
   "whitening": {
     "metadata": {
-      "title": "Teeth Whitening in Guadalajara | Dr. Alondra Robles",
+      "title": "Teeth Whitening in Guadalajara",
       "description": "Professional teeth whitening in Guadalajara with dentist Dr. Alondra Robles. Up to 4 shades whiter in one 45-min session. $2,200 MXN with dental cleaning included."
     },
     "hero": {
@@ -147,10 +147,10 @@
       "stat2": "per session"
     },
     "stats": {
-      "smiles": "Smiles transformed",
-      "satisfaction": "Satisfied patients",
+      "experience": "Years of experience",
+      "rating": "Google rating",
       "duration": "Per session",
-      "experience": "Years of experience"
+      "sessions": "Session, cleaning included"
     },
     "benefits": {
       "label": "Benefits",
